@@ -13,3 +13,4 @@ This project demonstrates advanced front-end techniques, including responsive de
 
 OUTPUT:
 
+<img width="1890" height="1036" alt="Image" src="https://github.com/user-attachments/assets/0346d233-42f0-4bb7-8e42-d2fb8b59f30e" />
