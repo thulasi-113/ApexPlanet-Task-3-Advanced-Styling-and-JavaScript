@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/3064/3064197.png" type="image/png">
+</head>
+<body>
+  <header>
+    <h1>🧠 Full-Stack Dev Quiz</h1>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2 id="question">Loading question...</h2>
+      <div id="options"></div>
+      <button class="btn" onclick="nextQuestion()">Next Question</button>
+    </section>
+
+    <section class="card">
+      <h2>😂 Random Joke</h2>
+      <button class="btn" onclick="getJoke()">Get a Joke</button>
+      <div id="joke">Click the button to load a joke!</div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Full-Stack FunQuiz. All rights reserved.</p>
+  </footer>
+</body>
+</html>
+
